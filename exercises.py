@@ -1,2 +1,3 @@
-a, b = map(int, input().split(", "))
-print((a + b) / 2)
+login = input()
+if login != "admin":
+    print("Доступ запрещен")
