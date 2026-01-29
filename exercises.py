@@ -1,2 +1,5 @@
-for i in range(5, 0, -1):
-    print(i, end=" ")
+day = input()
+if day == "суббота" or day == "воскресенье":
+    print("Выходной")
+else:
+    print("Работа")
