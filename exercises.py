@@ -1,5 +1,2 @@
-word, n = input().split(", ")
-n = int(n)
-
-for _ in range(n):
-    print(word, end=" ")
+a, b = map(int, input().split(", "))
+print(max(a, b))
