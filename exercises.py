@@ -1,4 +1,3 @@
-i = 1
-while i <= 5:
-    print(i, end=" ")
-    i += 1
+a, b = map(int, input().split(", "))
+res = a + b
+print(f"Сумма {a} и {b} равна {res}")
