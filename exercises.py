@@ -1,3 +1,3 @@
-f, e = map(int, input().split(", "))
-res = f + e
-print(f"Сумма {f} и {e} равна {res}")
+n = int(input())
+if n >= 10 and n <= 20:
+    print("В диапазоне")
