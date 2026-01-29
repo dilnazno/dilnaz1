@@ -1,2 +1,2 @@
-a, b = map(int, input().split(", "))
-print(abs(a - b))
+name, job = input().split(", ")
+print(f"{name} — это отличный {job}!")
