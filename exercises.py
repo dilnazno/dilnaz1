@@ -1,4 +1,2 @@
-n = int(input())
-while n >= 0:
-    print(n, end=" ")
-    n -= 1
+a, b = map(int, input().split(", "))
+print((a + b) / 2)
