@@ -1,2 +1,5 @@
-n = int(input())
-print(f"Квадрат числа {n} равен {n ** 2}")
+word, n = input().split(", ")
+n = int(n)
+
+for _ in range(n):
+    print(word, end=" ")
